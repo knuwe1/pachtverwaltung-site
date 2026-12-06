@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pachtverwaltung – kommunale Pachtverträge auf ALKIS, in QGIS und im Browser</title>
+  <meta name="description" content="Pachtverwaltung: Fachanwendung für Kommunen. Pachtverträge, Pächter und Pachtflächen auf ALKIS-Flurstücken verwalten – als QGIS-Plugin und als Web-Anwendung, mit PostGIS und lückenlosem Vorgangsprotokoll.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Pachtverwaltung – kommunale Pachtverträge auf ALKIS">
+  <meta property="og:description" content="Pachtverträge, Pächter und Pachtflächen auf ALKIS-Flurstücken verwalten – im QGIS-Plugin und im Browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/bilder/01_qgis_hauptansicht.png">
+  <link rel="icon" href="assets/logos/core.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-48.png" sizes="48x48">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="sprung" href="#hauptinhalt">Zum Inhalt springen</a>
+
+<header class="kopf">
+  <div class="inhalt">
+    <a class="marke" href="#"><img src="assets/logos/core.svg" alt="" width="34" height="34">Pachtverwaltung</a>
+    <nav class="haupt" aria-label="Hauptnavigation">
+      <a href="#nutzen">Nutzen</a>
+      <a href="#funktionen">Funktionen</a>
+      <a href="#wege">QGIS &amp; Web</a>
+      <a href="#sicherheit">Nachvollziehbarkeit</a>
+    </nav>
+    <a class="knopf klein" href="#kontakt">Demo anfragen</a>
+  </div>
+</header>
+
+<main id="hauptinhalt">
+
+  <div class="einstieg">
+    <div class="inhalt">
+      <div>
+        <span class="etikett">Fachanwendung für Kommunen</span>
+        <h1>Pachtverträge dort verwalten, wo die Flächen liegen.</h1>
+        <p class="lead">Die Pachtverwaltung verbindet Verträge, Pächter und Pachtflächen direkt mit den
+          ALKIS-Flurstücken Ihrer Gemeinde – im QGIS-Plugin am GIS-Arbeitsplatz oder als Web-Anwendung im Browser.
+          Änderungen im Kataster fallen auf, Lagepläne und Vertragstexte entstehen auf Knopfdruck, jeder Schritt
+          ist nachvollziehbar dokumentiert.</p>
+        <div class="aktionen">
+          <a class="knopf" href="#kontakt">Demo anfragen</a>
+          <a class="knopf zweit" href="#funktionen">Funktionen ansehen</a>
+        </div>
+      </div>
+      <figure>
+        <div class="buehne">
+          <a href="assets/bilder/01_qgis_hauptansicht.png"><img src="assets/bilder/01_qgis_hauptansicht.png" width="1600" height="1184"
+            alt="QGIS mit dem Pachtverwaltungs-Plugin: Karte mit farbig markierten Pachtlosen auf Flurstücken, rechts die Vertragsliste, unten die Vertragsdetails mit Pachtflächen und ALKIS-Bezug."></a>
+        </div>
+        <figcaption>QGIS-Plugin mit Demobestand „Musterstadt“: Karte, Vertragsliste und Vertragsdetails.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="nutzen" class="hell">
+    <div class="inhalt">
+      <h2>Schluss mit Listen, Ordnern und Kartenausdrucken</h2>
+      <p class="unterzeile">Kommunale Grundstücke werden oft über Tabellen, Papierakten und separate Karten verwaltet.
+        Die Pachtverwaltung führt das an einem Ort zusammen – mit der amtlichen Geometrie als Grundlage.</p>
+      <div class="raster">
+        <div class="karte">
+          <div class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg></div>
+          <h3>Auf ALKIS-Flurstücken</h3>
+          <p>Pachtflächen beziehen sich auf die Flurstücke des Liegenschaftskatasters – ganz oder als
+            zugeschnittene Teilfläche, mit Fläche aus der Geometrie.</p>
+        </div>
+        <div class="karte">
+          <div class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><polyline points="21 3 21 9 15 9"/></svg></div>
+          <h3>Fortführungen im Blick</h3>
+          <p>Ändert sich das Kataster, erkennt die Anwendung betroffene Verträge und führt durch die Übernahme –
+            statt dass die Abweichung erst bei der nächsten Abrechnung auffällt.</p>
+        </div>
+        <div class="karte">
+          <div class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+          <h3>Dokumente auf Knopfdruck</h3>
+          <p>Lagepläne mit Wappen und Maßstab, Vertragstexte aus eigenen Textbausteinen, Berichte als PDF –
+            aus den Daten, die ohnehin gepflegt werden.</p>
+        </div>
+        <div class="karte">
+          <div class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+          <h3>Nachvollziehbar</h3>
+          <p>Jede Änderung landet im Vorgang des Vertrags, Pächters oder Flurstücks – mit Zeitpunkt, Person
+            und Begründung, gegen nachträgliche Änderung gesichert.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="funktionen">
+    <div class="inhalt">
+      <h2>Was die Pachtverwaltung kann</h2>
+      <p class="unterzeile">Von der Erfassung des Vertrags bis zur Auswertung für den Haushalt.</p>
+
+      <div class="zeile">
+        <div class="text">
+          <h3>Verträge, Pächter und Flächen</h3>
+          <ul>
+            <li>Verträge mit Laufzeit, Kündigungsfristen, Verlängerung und Pachtzins – pauschal oder je Fläche</li>
+            <li>Pächter mit Kontakt- und Bankdaten, Erkennung von Dubletten</li>
+            <li>Pachtlose auf ganzen Flurstücken oder als Teilfläche, mit Assistent zum Zuschneiden</li>
+            <li>Kopieren, Zusammenführen, Beenden und Weiterverpachten mit Historie</li>
+            <li>Aufgaben am Vertrag, fällig zu einem festen Datum oder rechtzeitig vor Pachtende bzw. Kündigungsfrist</li>
+          </ul>
+        </div>
+        <figure><div class="buehne"><a href="assets/bilder/06_dialog_teilflaechen_assistent.png"><img src="assets/bilder/06_dialog_teilflaechen_assistent.png" width="820" height="640" loading="lazy"
+          alt="Assistent zum Anlegen einer Teilfläche auf einem Flurstück."></a></div>
+          <figcaption>Teilflächen-Assistent</figcaption></figure>
+      </div>
+
+      <div class="zeile umgekehrt">
+        <div class="text">
+          <h3>ALKIS-Fortführung</h3>
+          <ul>
+            <li>Import der NAS-Daten des Liegenschaftskatasters in PostGIS</li>
+            <li>Untergegangene oder geteilte Flurstücke werden an den betroffenen Pachtflächen markiert</li>
+            <li>Assistent für die Übernahme: neue Flurstücke zuordnen, Flächen nachführen, Vorgang dokumentieren</li>
+          </ul>
+        </div>
+        <figure><div class="buehne"><a href="assets/bilder/05_karte_fortfuehrung_flst101.png"><img src="assets/bilder/05_karte_fortfuehrung_flst101.png" width="1280" height="760" loading="lazy"
+          alt="Karte mit einer rot gestrichelt markierten Pachtfläche, deren Flurstück fortgeführt wurde."></a></div>
+          <figcaption>Fortgeführtes Flurstück: die betroffene Pachtfläche ist markiert.</figcaption></figure>
+      </div>
+
+      <div class="zeile">
+        <div class="text">
+          <h3>Lagepläne und Vertragstexte</h3>
+          <ul>
+            <li>Lageplan je Vertrag mit Wappen, Nordpfeil, Maßstab und Übersichtskarte</li>
+            <li>Vertragstexte aus versionierten Textbausteinen mit Platzhaltern für Parteien, Flächen und Pachtzins</li>
+            <li>Ausgabe als PDF oder ODT, Lageplan als Anlage</li>
+          </ul>
+        </div>
+        <figure><div class="buehne"><a href="assets/bilder/13_lageplan.png"><img src="assets/bilder/13_lageplan.png" width="1400" height="988" loading="lazy"
+          alt="Lageplan zum Pachtvertrag PV-2024-001 der Gemeinde Musterstadt mit rot umrandeten Pachtlosen, Legende, Maßstab und Wappen."></a></div>
+          <figcaption>Lageplan aus dem Demobestand</figcaption></figure>
+      </div>
+
+      <div class="zeile umgekehrt">
+        <div class="text">
+          <h3>Dokumente und Vertragsscan</h3>
+          <ul>
+            <li>Dokumentablage am Vertrag mit Versionen</li>
+            <li>Eingescannte Altverträge einlesen: Texterkennung schlägt Vertragsdaten und Flurstücke vor</li>
+            <li>Ganze Dokumentenordner auf einmal zuordnen, mit Protokoll</li>
+          </ul>
+        </div>
+        <figure><div class="buehne"><a href="assets/bilder/19_dialog_vertragsscan.png"><img src="assets/bilder/19_dialog_vertragsscan.png" width="1280" height="820" loading="lazy"
+          alt="Vertragsscan: links der eingelesene Landpachtvertrag, rechts die erkannten Angaben mit Vorschlag des passenden Vertrags und Pächters."></a></div>
+          <figcaption>Vertragsscan: erkannte Angaben zum Prüfen und Zuordnen</figcaption></figure>
+      </div>
+
+      <div class="zeile">
+        <div class="text">
+          <h3>Auswertungen</h3>
+          <ul>
+            <li>Kennzahlen auf einen Blick: verpachtete Fläche, Jahrespacht, auslaufende Verträge, Doppelverpachtungen</li>
+            <li>Über dreißig fertige Auswertungen, eigene Auswertungen im Baukasten</li>
+            <li>Bericht als PDF, Auswertungen als Kartenthema</li>
+            <li>Räumliche Abfrage: Verträge und Flächen in einem Gebiet finden</li>
+          </ul>
+        </div>
+        <figure><div class="buehne"><a href="assets/bilder/35_statistik_ueberblick.png"><img src="assets/bilder/35_statistik_ueberblick.png" width="1240" height="800" loading="lazy"
+          alt="Statistik-Überblick mit Kennzahlen wie aktive Verträge, verpachtete Fläche und Jahrespacht sowie Diagrammen nach Nutzungsart."></a></div>
+          <figcaption>Statistik-Überblick</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="wege" class="hell">
+    <div class="inhalt">
+      <h2>Am GIS-Arbeitsplatz oder im Browser</h2>
+      <p class="unterzeile">Beide Anwendungen nutzen denselben fachlichen Kern und dieselbe PostGIS-Datenbankstruktur.
+        Sie können klein im QGIS-Plugin beginnen und später ins Web wechseln – der Bestand wird übernommen.</p>
+      <div class="wege">
+        <div class="weg">
+          <img class="logo" src="assets/logos/qgis.svg" alt="" width="48" height="48">
+          <h3>QGIS-Plugin</h3>
+          <p>Für die Sachbearbeitung mit GIS-Erfahrung: Pachtverwaltung direkt in QGIS, mit allen Werkzeugen der Karte.</p>
+          <ul>
+            <li>Bearbeiten von Flächen direkt in der Karte</li>
+            <li>Kartenkopien und Lagepläne aus QGIS-Layouts</li>
+            <li>Eigene PostGIS-Datenbank, Sicherung als GeoPackage</li>
+          </ul>
+        </div>
+        <div class="weg">
+          <img class="logo" src="assets/logos/web.svg" alt="" width="48" height="48">
+          <h3>Web-Anwendung</h3>
+          <p>Für die ganze Verwaltung: Auskunft und Bearbeitung im Browser, ohne Installation am Arbeitsplatz.</p>
+          <ul>
+            <li>Rollen für Auskunft, Sachbearbeitung und Verwaltung</li>
+            <li>Zentrale Anmeldung, Betrieb im eigenen Rechenzentrum</li>
+            <li>Außendienst: Flächen vor Ort erfassen, auch ohne Netz</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sicherheit">
+    <div class="inhalt">
+      <h2>Nachvollziehbar und sicher</h2>
+      <p class="unterzeile">Pachtverhältnisse sind Vermögensverwaltung. Die Anwendung ist darauf ausgelegt, dass
+        Rechnungsprüfung und Akteneinsicht jederzeit nachvollziehen können, was wann warum geändert wurde.</p>
+      <div class="raster">
+        <div class="karte">
+          <h3>Vorgangsprotokoll</h3>
+          <p>Ein Vorgang je Vertrag, Pächter und Flurstück für den ganzen Lebenszyklus – erfasst in der Datenbank,
+            auch bei Bearbeitung direkt in der Karte.</p>
+        </div>
+        <div class="karte">
+          <h3>Prüfkette</h3>
+          <p>Einträge werden nur angefügt und über Prüfsummen verkettet. Nachträglich veränderte oder fehlende
+            Einträge fallen bei der Integritätsprüfung auf.</p>
+        </div>
+        <div class="karte">
+          <h3>Begründungspflicht</h3>
+          <p>Für festgelegte Aktionen – etwa das Löschen eines Vertrags – verlangt die Datenbank eine Begründung.
+            Welche das sind, bestimmt die Verwaltung.</p>
+        </div>
+        <div class="karte">
+          <h3>Rollen in der Datenbank</h3>
+          <p>Lesen, Bearbeiten und Verwalten sind als Datenbankrollen abgestuft und werden dort durchgesetzt,
+            nicht nur in der Oberfläche.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hell">
+    <div class="inhalt">
+      <h2>Offene Standards</h2>
+      <p class="unterzeile">Die Pachtverwaltung baut auf freier Software auf: QGIS, PostgreSQL mit PostGIS und
+        ALKIS-Daten im NAS-Format. Ihre Daten liegen in einer offenen Datenbank in Ihrer Hand und lassen sich
+        jederzeit als GeoPackage sichern.</p>
+    </div>
+  </section>
+
+  <section id="kontakt" class="kontakt">
+    <div class="inhalt">
+      <h2>Interesse?</h2>
+      <p class="unterzeile">Wir zeigen Ihnen die Pachtverwaltung gern an einem Demobestand und besprechen,
+        wie Ihr bestehender Vertragsbestand übernommen werden kann.</p>
+      <div class="aktionen">
+        <!-- TODO: Kontaktadresse eintragen (auch in impressum.html) -->
+        <a class="knopf" href="mailto:kontakt@example.org?subject=Pachtverwaltung%20%E2%80%93%20Demo">Demo per E-Mail anfragen</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inhalt">
+    <span>© 2026 Knut Wehr und Jens Rieso · Pachtverwaltung</span>
+    <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+</body>
+</html>
